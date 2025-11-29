@@ -1,0 +1,13 @@
+### Criar venda
+POST http://localhost:8080/sales
+Content-Type: application/json
+
+{
+  "saleDate": "2025-11-28",
+  "saleValue": 500.00,
+  "sellerId": 1,
+  "sellerName": "Caroline"
+}
+
+### Consultar relatório
+GET http://localhost:8080/sales/report?start=2025-11-01&end=2025-11-30
